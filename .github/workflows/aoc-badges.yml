@@ -1,0 +1,29 @@
+name: Update AoC badges
+
+on:
+  # every 6 hours during December, plus a button to run it manually
+  schedule:
+    - cron: '0 */6 * 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: J0B10/aoc-badges-action@v3
+        with:
+          userid: ${{ secrets.AOC_PRIVATE_LEADERBOARD }}
+          session: ${{ secrets.AOC_SESSION }}
+          year: 2026
+          # matches the "2026 ⭐" badge in README.md
+          starsRegex: '(?<=https:\/\/img\.shields\.io\/badge\/2026%20⭐-)[0-9]+(?=-yellow)'
+
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Update AoC badges
+          file_pattern: README.md
