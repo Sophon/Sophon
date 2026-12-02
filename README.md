@@ -8,6 +8,10 @@ Formerly a mobile dev (2020-2026), presently a BE dev. Always playing catch-up.
 >
 > - Michael T. Nygard, Release It!
 
+## Advent of Code
+
+![](https://img.shields.io/badge/stars%20⭐-0-yellow)
+
 ## 📈 Stats
 <table border="0" border="none">
  <tr>
