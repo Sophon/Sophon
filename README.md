@@ -10,7 +10,7 @@ Formerly a mobile dev (2020-2026), presently a BE dev. Always playing catch-up.
 
 ## Advent of Code
 
-- ![](https://img.shields.io/badge/2026-⭐%204%20📅%203-green)
+- ![](https://img.shields.io/badge/2026-⭐%204%20📅%202-green)
 
 
 ## 📈 Stats
