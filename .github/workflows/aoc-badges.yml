@@ -23,7 +23,7 @@ jobs:
           # stars: the number after "⭐ "
           starsRegex: '(?<=badge\/2026-⭐%20)[0-9]+(?=%20📅)'
           # days completed: the number after "📅 "
-          daysCompletedRegex: '(?<=badge\/2026-⭐%20[0-9]+%20📅%20)[0-9]+(?=-yellow)'
+          daysCompletedRegex: '(?<=📅%20)[0-9]+(?=-yellow)'
 
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
